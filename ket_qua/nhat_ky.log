@@ -1,0 +1,68 @@
+2026-12-08 15:08:16,228 INFO giao_thong.quy_trinh: === Bat dau giai doan nap
+2026-12-08 15:08:16,486 INFO giao_thong.nap: Nap NapCsv(duong_dan='segment_status.csv') lam nguon 'trang_thai': 90938 dong, 4 cot
+2026-12-08 15:08:17,084 INFO giao_thong.nap: Nap NapCsv(duong_dan='segments.csv') lam nguon 'doan_duong': 84633 dong, 11 cot
+2026-12-08 15:08:18,293 INFO giao_thong.nap: Hop nhat: 90938 dong trang thai, 84633 doan duong -> 90938 dong; 0 dong co khoa mo coi; 74606 doan duong khong co ban ghi toc do nao
+2026-12-08 15:08:18,315 INFO giao_thong.quy_trinh: Nap: so dong ra 90938, ghi data/interim/du_lieu_hop_nhat.pkl
+2026-12-08 15:08:18,316 INFO giao_thong.quy_trinh: === Xong giai doan nap
+2026-12-08 15:08:18,316 INFO giao_thong.quy_trinh: === Bat dau giai doan lam-sach
+2026-12-08 15:08:18,339 INFO giao_thong.lam_sach: Lam sach: bat dau voi 90938 dong, 12 cot
+2026-12-08 15:08:18,456 INFO giao_thong.lam_sach:   chuyen kieu cot _id: 0 o sai kieu/ngoai mien
+2026-12-08 15:08:18,578 INFO giao_thong.lam_sach:   chuyen kieu cot segment_id: 0 o sai kieu/ngoai mien
+2026-12-08 15:08:18,701 INFO giao_thong.lam_sach:   chuyen kieu cot s_node_id: 0 o sai kieu/ngoai mien
+2026-12-08 15:08:18,822 INFO giao_thong.lam_sach:   chuyen kieu cot e_node_id: 0 o sai kieu/ngoai mien
+2026-12-08 15:08:18,967 INFO giao_thong.lam_sach:   chuyen kieu cot street_id: 0 o sai kieu/ngoai mien
+2026-12-08 15:08:19,073 INFO giao_thong.lam_sach:   chuyen kieu cot street_level: 0 o sai kieu/ngoai mien
+2026-12-08 15:08:19,183 INFO giao_thong.lam_sach:   chuyen kieu cot velocity: 107 o sai kieu/ngoai mien
+2026-12-08 15:08:19,250 INFO giao_thong.lam_sach:   chuyen kieu cot max_velocity: 0 o sai kieu/ngoai mien
+2026-12-08 15:08:19,365 INFO giao_thong.lam_sach:   chuyen kieu cot length: 162 o sai kieu/ngoai mien
+2026-12-08 15:08:19,477 INFO giao_thong.lam_sach:   chuyen kieu cot updated_at: 0 o sai dinh dang thoi gian
+2026-12-08 15:08:19,925 INFO giao_thong.lam_sach:   chuan hoa cot street_name: 1150 o, 695 -> 687 gia tri khac nhau
+2026-12-08 15:08:20,092 INFO giao_thong.lam_sach:   chuan hoa cot street_type: 151 o, 26 -> 13 gia tri khac nhau
+2026-12-08 15:08:20,155 INFO giao_thong.lam_sach:   xu ly thieu: 82590 o thieu, bo 107 dong thieu cot ['segment_id', 'updated_at', 'velocity', 'street_level']
+2026-12-08 15:08:20,206 INFO giao_thong.lam_sach:   loai trung: bo 16376 dong (khoa ['segment_id', 'velocity'], cua so 1min)
+2026-12-08 15:08:20,219 INFO giao_thong.lam_sach: Lam sach: 90938 dong vao, 74455 dong ra, dong bi loai theo ly do: {'gia_tri_thieu': 107, 'ban_ghi_trung': 16376}
+2026-12-08 15:08:20,219 INFO giao_thong.lam_sach: Lam sach: bat dau voi 90938 dong, 12 cot
+2026-12-08 15:08:20,337 INFO giao_thong.lam_sach:   chuyen kieu cot _id: 0 o sai kieu/ngoai mien
+2026-12-08 15:08:20,452 INFO giao_thong.lam_sach:   chuyen kieu cot segment_id: 0 o sai kieu/ngoai mien
+2026-12-08 15:08:20,569 INFO giao_thong.lam_sach:   chuyen kieu cot s_node_id: 0 o sai kieu/ngoai mien
+2026-12-08 15:08:20,685 INFO giao_thong.lam_sach:   chuyen kieu cot e_node_id: 0 o sai kieu/ngoai mien
+2026-12-08 15:08:20,804 INFO giao_thong.lam_sach:   chuyen kieu cot street_id: 0 o sai kieu/ngoai mien
+2026-12-08 15:08:20,909 INFO giao_thong.lam_sach:   chuyen kieu cot street_level: 0 o sai kieu/ngoai mien
+2026-12-08 15:08:21,023 INFO giao_thong.lam_sach:   chuyen kieu cot velocity: 107 o sai kieu/ngoai mien
+2026-12-08 15:08:21,090 INFO giao_thong.lam_sach:   chuyen kieu cot max_velocity: 0 o sai kieu/ngoai mien
+2026-12-08 15:08:21,204 INFO giao_thong.lam_sach:   chuyen kieu cot length: 162 o sai kieu/ngoai mien
+2026-12-08 15:08:21,290 INFO giao_thong.lam_sach:   chuyen kieu cot updated_at: 0 o sai dinh dang thoi gian
+2026-12-08 15:08:21,690 INFO giao_thong.lam_sach:   chuan hoa cot street_name: 1150 o, 695 -> 687 gia tri khac nhau
+2026-12-08 15:08:21,860 INFO giao_thong.lam_sach:   chuan hoa cot street_type: 151 o, 26 -> 13 gia tri khac nhau
+2026-12-08 15:08:21,923 INFO giao_thong.lam_sach:   xu ly thieu: 82590 o thieu, bo 107 dong thieu cot ['segment_id', 'updated_at', 'velocity', 'street_level']
+2026-12-08 15:08:21,968 INFO giao_thong.lam_sach:   loai trung: bo 16376 dong (khoa ['segment_id', 'velocity'], cua so 1min)
+2026-12-08 15:08:21,980 INFO giao_thong.lam_sach: Lam sach: 90938 dong vao, 74455 dong ra, dong bi loai theo ly do: {'gia_tri_thieu': 107, 'ban_ghi_trung': 16376}
+2026-12-08 15:08:22,147 INFO giao_thong.lam_sach:   chuyen kieu cot _id: 0 o sai kieu/ngoai mien
+2026-12-08 15:08:22,277 INFO giao_thong.lam_sach:   chuyen kieu cot segment_id: 0 o sai kieu/ngoai mien
+2026-12-08 15:08:22,401 INFO giao_thong.lam_sach:   chuyen kieu cot s_node_id: 0 o sai kieu/ngoai mien
+2026-12-08 15:08:22,525 INFO giao_thong.lam_sach:   chuyen kieu cot e_node_id: 0 o sai kieu/ngoai mien
+2026-12-08 15:08:22,645 INFO giao_thong.lam_sach:   chuyen kieu cot street_id: 0 o sai kieu/ngoai mien
+2026-12-08 15:08:22,747 INFO giao_thong.lam_sach:   chuyen kieu cot street_level: 0 o sai kieu/ngoai mien
+2026-12-08 15:08:22,859 INFO giao_thong.lam_sach:   chuyen kieu cot velocity: 107 o sai kieu/ngoai mien
+2026-12-08 15:08:22,927 INFO giao_thong.lam_sach:   chuyen kieu cot max_velocity: 0 o sai kieu/ngoai mien
+2026-12-08 15:08:23,046 INFO giao_thong.lam_sach:   chuyen kieu cot length: 162 o sai kieu/ngoai mien
+2026-12-08 15:08:23,138 INFO giao_thong.lam_sach:   chuyen kieu cot updated_at: 0 o sai dinh dang thoi gian
+2026-12-08 15:08:23,744 INFO giao_thong.quy_trinh: Lam sach: vao 90938 dong, ra 74455 dong, loai 16483 dong; thong ke {'gia_tri_thieu': 82590, 'ban_ghi_trung': 16376, 'kieu_sai': 269, 'danh_muc_chuan_hoa': 1301}
+2026-12-08 15:08:23,752 INFO giao_thong.quy_trinh: === Xong giai doan lam-sach
+2026-12-08 15:08:23,753 INFO giao_thong.quy_trinh: === Bat dau giai doan phan-tich
+2026-12-08 15:08:23,916 INFO giao_thong.quy_trinh: Phan tich: 74455 dong vao; ket qua {'toc_do_trung_vi_cao_diem_kmh': 20.0, 'toc_do_trung_vi_ngoai_cao_diem_kmh': 31.0, 'muc_giam_toc_do_cao_diem_pt': 35.48, 'gio_un_tac_nhat': 9, 'ty_le_un_tac_gio_do_pt': 52.33, 'ty_le_un_tac_chung_pt': 27.43, 'cap_duong_cham_nhat': 4, 'toc_do_trung_vi_cap_cham_nhat_kmh': 21.0}
+2026-12-08 15:08:23,920 INFO giao_thong.quy_trinh: === Xong giai doan phan-tich
+2026-12-08 15:08:23,920 INFO giao_thong.quy_trinh: === Bat dau giai doan bieu-do
+2026-12-08 15:08:25,287 INFO giao_thong.lam_sach:   chuyen kieu cot _id: 0 o sai kieu/ngoai mien
+2026-12-08 15:08:25,401 INFO giao_thong.lam_sach:   chuyen kieu cot segment_id: 0 o sai kieu/ngoai mien
+2026-12-08 15:08:25,529 INFO giao_thong.lam_sach:   chuyen kieu cot s_node_id: 0 o sai kieu/ngoai mien
+2026-12-08 15:08:25,655 INFO giao_thong.lam_sach:   chuyen kieu cot e_node_id: 0 o sai kieu/ngoai mien
+2026-12-08 15:08:25,768 INFO giao_thong.lam_sach:   chuyen kieu cot street_id: 0 o sai kieu/ngoai mien
+2026-12-08 15:08:25,882 INFO giao_thong.lam_sach:   chuyen kieu cot street_level: 0 o sai kieu/ngoai mien
+2026-12-08 15:08:26,005 INFO giao_thong.lam_sach:   chuyen kieu cot velocity: 107 o sai kieu/ngoai mien
+2026-12-08 15:08:26,070 INFO giao_thong.lam_sach:   chuyen kieu cot max_velocity: 0 o sai kieu/ngoai mien
+2026-12-08 15:08:26,179 INFO giao_thong.lam_sach:   chuyen kieu cot length: 162 o sai kieu/ngoai mien
+2026-12-08 15:08:26,264 INFO giao_thong.lam_sach:   chuyen kieu cot updated_at: 0 o sai dinh dang thoi gian
+2026-12-08 15:08:29,783 INFO giao_thong.quy_trinh: Bieu do: ghi 9 hinh vao ket_qua/hinh
+2026-12-08 15:08:29,796 INFO giao_thong.quy_trinh: Ghi ket_qua/tom_tat.json
+2026-12-08 15:08:29,802 INFO giao_thong.quy_trinh: === Xong giai doan bieu-do

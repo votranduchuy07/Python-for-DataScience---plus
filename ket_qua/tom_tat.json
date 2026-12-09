@@ -1,0 +1,60 @@
+{
+  "nhom": "XX",
+  "thanh_vien": [
+    "MSSV1",
+    "MSSV2",
+    "MSSV3",
+    "MSSV4"
+  ],
+  "cau_hoi": "Toc do di chuyen tren cac doan duong TP.HCM giam bao nhieu phan tram trong gio cao diem so voi ngoai gio cao diem, khung gio nao co ty le un tac cao nhat, va cap duong nao cham nhat?",
+  "nguon_du_lieu": [
+    {
+      "ten": "segment_status",
+      "loai": "csv",
+      "duong_dan": "data/raw/segment_status.csv"
+    },
+    {
+      "ten": "segments",
+      "loai": "csv",
+      "duong_dan": "data/raw/segments.csv"
+    }
+  ],
+  "so_dong_tho": 90938,
+  "so_dong_sach": 74455,
+  "thong_ke_lam_sach": {
+    "gia_tri_thieu": 82590,
+    "ban_ghi_trung": 16376,
+    "kieu_sai": 269,
+    "danh_muc_chuan_hoa": 1301
+  },
+  "ket_qua": {
+    "toc_do_trung_vi_cao_diem_kmh": 20.0,
+    "toc_do_trung_vi_ngoai_cao_diem_kmh": 31.0,
+    "muc_giam_toc_do_cao_diem_pt": 35.48,
+    "gio_un_tac_nhat": 9,
+    "ty_le_un_tac_gio_do_pt": 52.33,
+    "ty_le_un_tac_chung_pt": 27.43,
+    "cap_duong_cham_nhat": 4,
+    "toc_do_trung_vi_cap_cham_nhat_kmh": 21.0
+  },
+  "hinh": [
+    "ket_qua/hinh/h1_toc_do_theo_gio.png",
+    "ket_qua/hinh/h2_ty_le_un_tac_theo_gio.png",
+    "ket_qua/hinh/h3_toc_do_theo_cap_duong.png",
+    "ket_qua/hinh/h4_loi_tong_quan.png",
+    "ket_qua/hinh/h5_loi_gia_tri_thieu_theo_cot.png",
+    "ket_qua/hinh/h6_loi_sai_kieu_theo_cot.png",
+    "ket_qua/hinh/h7_loi_phan_bo_toc_do.png",
+    "ket_qua/hinh/h8_loi_chuan_hoa_danh_muc.png",
+    "ket_qua/hinh/h9_loi_ban_ghi_trung_theo_thang.png"
+  ],
+  "bang": [
+    "ket_qua/bang/b1_tong_hop_theo_gio.csv",
+    "ket_qua/bang/b2_tong_hop_theo_cap_duong_cao_diem.csv",
+    "ket_qua/bang/b3_khuyet_tat_theo_cot.csv",
+    "ket_qua/bang/b4_ban_ghi_trung_theo_thang.csv"
+  ],
+  "seed": 20262,
+  "phien_ban_python": "3.14.8",
+  "thoi_gian_chay_giay": 13.6
+}
